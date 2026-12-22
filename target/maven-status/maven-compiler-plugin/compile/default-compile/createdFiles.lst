@@ -1,0 +1,7 @@
+mx\avecias\cfdiave\InterceptorConfig.class
+mx\avecias\cfdiave\controller\rest\UsuarioController.class
+mx\avecias\cfdiave\interceptor\LogInterceptor.class
+mx\avecias\cfdiave\CfdiaveApplication.class
+mx\avecias\cfdiave\controller\advice\Handler.class
+mx\avecias\cfdiave\controller\service\UsuarioService.class
+mx\avecias\cfdiave\model\dto\Usuario.class
